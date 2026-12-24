@@ -44,7 +44,7 @@ export default function RootLayout({ children }) {
               <Link href="/catalogo" className="hover:text-branco">Catálogo</Link>
               <Link href="/colecoes" className="hover:text-branco">Coleções</Link>
               <Link href="/autores" className="hover:text-branco">Autores</Link>
-              <Link href="/como-publicar" className="hover:text-branco">Como publicar</Link>
+              <Link href="/como-publicar" className="hover:text-branco">Como Publicar</Link>
               <Link href="/termos" className="hover:text-branco">Termos de uso e direitos autorais</Link>
             </nav>
             <p className="font-semibold text-branco">Nexus Editora</p>

@@ -60,7 +60,7 @@ export default async function Home() {
         <CardInstitucional
           titulo="Oito grandes áreas do conhecimento"
           texto="A Editora recebe propostas de obras nas oito grandes áreas da CAPES, de Ciências Exatas e da Terra a Linguística, Letras e Artes."
-          link={{ href: "/como-publicar", rotulo: "Como publicar" }}
+          link={{ href: "/como-publicar", rotulo: "Como Publicar" }}
         />
       </Carrossel>
 
@@ -115,7 +115,7 @@ export default async function Home() {
             href="/como-publicar"
             className="border border-branco px-6 py-3 text-sm font-medium text-branco transition-colors hover:bg-branco hover:text-azul"
           >
-            Como publicar
+            Como Publicar
           </Link>
         </div>
       </section>
