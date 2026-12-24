@@ -2,7 +2,7 @@ import CabecalhoPagina from "@/components/CabecalhoPagina";
 import EstruturaCapa from "@/components/EstruturaCapa";
 
 export const metadata = {
-  title: "Como publicar",
+  title: "Como Publicar",
 };
 
 const ID_MODELO = "1Bt5V9HIvKQPAoW8QfkVV59JT5V6-SyAMQBNQ4Cqxlfk";
@@ -57,7 +57,7 @@ export default function ComoPublicar() {
   return (
     <div>
       <CabecalhoPagina
-        titulo="Como publicar"
+        titulo="Como Publicar"
         texto="A Nexus Editora publica livros em acesso aberto. Veja como enviar sua proposta."
       />
       <section className="mx-auto max-w-3xl px-6 py-14">

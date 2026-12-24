@@ -9,7 +9,7 @@ const LINKS = [
   { href: "/catalogo", rotulo: "Catálogo" },
   { href: "/colecoes", rotulo: "Coleções" },
   { href: "/autores", rotulo: "Autores" },
-  { href: "/como-publicar", rotulo: "Como publicar" },
+  { href: "/como-publicar", rotulo: "Como Publicar" },
   { href: "/sobre", rotulo: "Sobre a Editora" },
   { href: "/contato", rotulo: "Contato" },
 ];
