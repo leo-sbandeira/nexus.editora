@@ -42,7 +42,19 @@ function FichaTecnica({ livro }) {
     ["Editora", livro.editora_nome],
     ["Cidade", livro.cidade],
     ["ISBN", livro.isbn],
-    ["DOI", livro.doi],
+    [
+      "DOI",
+      livro.doi ? (
+        <a
+          href={`https://doi.org/${livro.doi}`}
+          target="_blank"
+          rel="noopener noreferrer"
+          className="text-azul underline underline-offset-2 hover:text-azul-escuro"
+        >
+          {`https://doi.org/${livro.doi}`}
+        </a>
+      ) : null,
+    ],
     ["Licença", livro.licenca],
   ].filter(([, valor]) => valor !== null && valor !== undefined && valor !== "");
 
